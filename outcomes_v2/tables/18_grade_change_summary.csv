@@ -1,0 +1,7 @@
+Track,Change,mean,std,min,max
+"Track A (primary, as recorded)",delta_G2_G1,-0.1949367088607595,1.9718770679509836,-12.0,4.0
+"Track A (primary, as recorded)",delta_G3_G2,-0.29873417721518986,1.9877476010815867,-10.0,3.0
+"Track A (primary, as recorded)",delta_G3_G1,-0.4936708860759494,2.762481677461891,-12.0,4.0
+"Track B (sensitivity, G3 > 0)",delta_G2_G1,0.0896358543417367,1.4173202803663756,-4.0,4.0
+"Track B (sensitivity, G3 > 0)",delta_G3_G2,0.16526610644257703,0.8400931257231699,-2.0,3.0
+"Track B (sensitivity, G3 > 0)",delta_G3_G1,0.2549019607843137,1.5044913298884868,-3.0,4.0

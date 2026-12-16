@@ -1,0 +1,5 @@
+Track,fail_any,Total students,Passing,Failing,P(Pass | group) %,95% CI low %,95% CI high %,Small group (n<10)
+"Track A (primary, as recorded)",0 failures,312,234,78,75.0,69.91081561138155,79.48105351893504,False
+"Track A (primary, as recorded)",≥1 failure,83,31,52,37.34939759036145,27.719687339769372,48.098314470449246,False
+"Track B (sensitivity, G3 > 0)",0 failures,294,234,60,79.59183673469387,74.61717194024835,83.80317044222403,False
+"Track B (sensitivity, G3 > 0)",≥1 failure,63,31,32,49.20634920634921,37.26680881398467,61.23711372504527,False

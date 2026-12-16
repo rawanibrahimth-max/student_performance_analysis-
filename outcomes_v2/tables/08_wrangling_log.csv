@@ -1,0 +1,7 @@
+Item,Finding,Detection,Action
+Types,Integers kept; labels set to categorical,Documented schema,Values unchanged
+Missing values,None found (0 cells),isna() across all 33 columns,No imputation performed
+Duplicates,None found (full row and feature-only),duplicated(),Nothing removed
+Invalid values,None found,Range and label validation,Nothing changed
+"Outliers (absences, age, failures, rare ordinal codes)",Genuine observations,IQR profile + domain check,Kept; absences_iqr_flag added
+G3 = 0 (38 records),Unexplained zero block,"Profile, hypergeometric test, G2→G3 drift, Portuguese diagnostic","Kept; g3_zero_flag; Track A primary, Track B sensitivity"

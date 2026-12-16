@@ -1,0 +1,7 @@
+Track,absence_category,Total students,Passing,Failing,P(Pass | group) %,95% CI low %,95% CI high %,Small group (n<10)
+"Track A (primary, as recorded)",None (0),115,65,50,56.52173913043478,47.39576373324715,65.22609411741396,False
+"Track A (primary, as recorded)",Low (1–5),134,105,29,78.35820895522389,70.64803213247409,84.48777435870774,False
+"Track A (primary, as recorded)",High (≥6),146,95,51,65.06849315068493,57.03887370171796,72.32549604367544,False
+"Track B (sensitivity, G3 > 0)",None (0),77,65,12,84.41558441558442,74.70629230044415,90.85412777751817,False
+"Track B (sensitivity, G3 > 0)",Low (1–5),134,105,29,78.35820895522389,70.64803213247409,84.48777435870774,False
+"Track B (sensitivity, G3 > 0)",High (≥6),146,95,51,65.06849315068493,57.03887370171796,72.32549604367544,False

@@ -1,0 +1,34 @@
+,Role,Type,"Selected (consensus, Track A)",Retained for descriptive analysis,In PCA V1,In PCA V2,Why not in PCA V1
+age,Demographic/context,numeric,True,Yes (all 30 non-grade variables are kept in the dataset),False,False,Demographic/context: not a learning behaviour
+Medu,Family background,ordinal,True,Yes (all 30 non-grade variables are kept in the dataset),False,False,Family background: used as a supplementary variable instead
+Fedu,Family background,ordinal,True,Yes (all 30 non-grade variables are kept in the dataset),False,False,Family background: used as a supplementary variable instead
+traveltime,Demographic/context,ordinal,True,Yes (all 30 non-grade variables are kept in the dataset),False,True,In V2 only (context/wellbeing)
+studytime,Academic behaviour,ordinal,False,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+failures,Academic behaviour,count/ordinal,True,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+famrel,Lifestyle/wellbeing,ordinal,False,Yes (all 30 non-grade variables are kept in the dataset),False,True,In V2 only (context/wellbeing)
+freetime,Lifestyle/wellbeing,ordinal,False,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+goout,Lifestyle/wellbeing,ordinal,True,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+Dalc,Lifestyle/wellbeing,ordinal,True,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+Walc,Lifestyle/wellbeing,ordinal,False,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+health,Lifestyle/wellbeing,ordinal,False,Yes (all 30 non-grade variables are kept in the dataset),False,True,In V2 only (context/wellbeing)
+absences,Academic behaviour,count,False,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+school,Demographic/context,binary,False,Yes (all 30 non-grade variables are kept in the dataset),False,False,Demographic/context: not a learning behaviour
+sex,Demographic/context,binary,False,Yes (all 30 non-grade variables are kept in the dataset),False,False,Demographic/context: not a learning behaviour
+address,Demographic/context,binary,False,Yes (all 30 non-grade variables are kept in the dataset),False,False,Demographic/context: not a learning behaviour
+famsize,Family background,binary,False,Yes (all 30 non-grade variables are kept in the dataset),False,False,Demographic/context: not a learning behaviour
+Pstatus,Family background,binary,False,Yes (all 30 non-grade variables are kept in the dataset),False,False,Demographic/context: not a learning behaviour
+schoolsup,Support/resources,binary,True,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+famsup,Support/resources,binary,False,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+paid,Support/resources,binary,False,Yes (all 30 non-grade variables are kept in the dataset),False,True,In V2 only (context/wellbeing)
+activities,Lifestyle/wellbeing,binary,False,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+nursery,Family background,binary,False,Yes (all 30 non-grade variables are kept in the dataset),False,False,Not a learning behaviour
+higher,Academic behaviour,binary,True,Yes (all 30 non-grade variables are kept in the dataset),False,True,V1: only 5.1% answer 'no'; rare binaries behave poorly once standardised (in V2)
+internet,Support/resources,binary,False,Yes (all 30 non-grade variables are kept in the dataset),True,True,
+romantic,Lifestyle/wellbeing,binary,True,Yes (all 30 non-grade variables are kept in the dataset),False,False,Not a learning behaviour
+Mjob,Family background,nominal,True,Yes (all 30 non-grade variables are kept in the dataset),False,False,Nominal with >2 levels: integer coding would invent distances
+Fjob,Family background,nominal,False,Yes (all 30 non-grade variables are kept in the dataset),False,False,Nominal with >2 levels: integer coding would invent distances
+reason,Demographic/context,nominal,False,Yes (all 30 non-grade variables are kept in the dataset),False,False,Demographic/context: not a learning behaviour
+guardian,Family background,nominal,False,Yes (all 30 non-grade variables are kept in the dataset),False,False,Nominal with >2 levels: integer coding would invent distances
+G1,Prior grade,grade,False,RQ3 and as a stratifier only,False,False,"Grade: the PCA is behavioural, so grades are excluded (leakage/circularity)"
+G2,Prior grade,grade,False,RQ3 and as a stratifier only,False,False,"Grade: the PCA is behavioural, so grades are excluded (leakage/circularity)"
+G3,Outcome,grade,False,Outcome,False,False,"Grade: the PCA is behavioural, so grades are excluded (leakage/circularity)"

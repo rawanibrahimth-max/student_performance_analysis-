@@ -1,0 +1,34 @@
+Column,Meaning (UCI documentation),Type,Role,File dtype,Example (row 1),Unique values,Missing
+school,"Student's school (GP = Gabriel Pereira, MS = Mousinho da Silveira)",binary,Demographic/context,str,GP,2,0
+sex,Student's sex (F/M),binary,Demographic/context,str,F,2,0
+age,Student's age (documented 15–22),numeric,Demographic/context,int64,18,8,0
+address,Home address type (U urban / R rural),binary,Demographic/context,str,U,2,0
+famsize,Family size (LE3 ≤ 3 / GT3 > 3),binary,Family background,str,GT3,2,0
+Pstatus,Parents' cohabitation status (T together / A apart),binary,Family background,str,A,2,0
+Medu,"Mother's education (0 none, 1 primary 4th grade, 2 5th–9th grade, 3 secondary, 4 higher)",ordinal,Family background,int64,4,5,0
+Fedu,Father's education (same 0–4 scale),ordinal,Family background,int64,4,5,0
+Mjob,"Mother's job (teacher, health, services, at_home, other)",nominal,Family background,str,at_home,5,0
+Fjob,"Father's job (teacher, health, services, at_home, other)",nominal,Family background,str,teacher,5,0
+reason,"Reason to choose this school (home, reputation, course, other)",nominal,Demographic/context,str,course,4,0
+guardian,"Student's guardian (mother, father, other)",nominal,Family background,str,mother,3,0
+traveltime,"Home-to-school travel time (1 <15 min, 2 15–30, 3 30–60, 4 >60 min)",ordinal,Demographic/context,int64,2,4,0
+studytime,"Weekly study time (1 <2 h, 2 2–5 h, 3 5–10 h, 4 >10 h)",ordinal,Academic behaviour,int64,2,4,0
+failures,Number of past class failures (documented 'n if 1≤n<3 else 4'; observed 0–3),count/ordinal,Academic behaviour,int64,0,4,0
+schoolsup,Extra educational support from school,binary,Support/resources,str,yes,2,0
+famsup,Family educational support,binary,Support/resources,str,no,2,0
+paid,Extra paid classes within the course subject,binary,Support/resources,str,no,2,0
+activities,Extra-curricular activities,binary,Lifestyle/wellbeing,str,no,2,0
+nursery,Attended nursery school,binary,Family background,str,yes,2,0
+higher,Wants to take higher education,binary,Academic behaviour,str,yes,2,0
+internet,Internet access at home,binary,Support/resources,str,no,2,0
+romantic,In a romantic relationship,binary,Lifestyle/wellbeing,str,no,2,0
+famrel,Quality of family relationships (1 very bad – 5 excellent),ordinal,Lifestyle/wellbeing,int64,4,5,0
+freetime,Free time after school (1 very low – 5 very high),ordinal,Lifestyle/wellbeing,int64,3,5,0
+goout,Going out with friends (1 very low – 5 very high),ordinal,Lifestyle/wellbeing,int64,4,5,0
+Dalc,Workday alcohol consumption (1 very low – 5 very high),ordinal,Lifestyle/wellbeing,int64,1,5,0
+Walc,Weekend alcohol consumption (1 very low – 5 very high),ordinal,Lifestyle/wellbeing,int64,1,5,0
+health,Current health status (1 very bad – 5 very good),ordinal,Lifestyle/wellbeing,int64,3,5,0
+absences,Number of school absences (documented 0–93),count,Academic behaviour,int64,6,34,0
+G1,First-period grade (0–20),grade,Prior grade,int64,5,17,0
+G2,Second-period grade (0–20),grade,Prior grade,int64,6,17,0
+G3,Final grade (0–20); the outcome,grade,Outcome,int64,6,18,0

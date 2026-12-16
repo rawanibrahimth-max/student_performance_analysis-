@@ -1,0 +1,5 @@
+Track,Condition,Total students,G3 passing,P(G3 pass | cond) %,95% CI low %,95% CI high %
+"Track A (primary, as recorded)",G2 passed (≥10),249,241,96.78714859437751,93.78942791062235,98.36318071881726
+"Track A (primary, as recorded)",G2 failed (<10),146,24,16.438356164383563,11.302482647674395,23.29505746485851
+"Track B (sensitivity, G3 > 0)",G2 passed (≥10),247,241,97.57085020242916,94.80262155802319,98.8820512647346
+"Track B (sensitivity, G3 > 0)",G2 failed (<10),110,24,21.818181818181817,15.12295618032512,30.415338354662307

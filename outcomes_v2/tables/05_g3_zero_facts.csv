@@ -1,0 +1,14 @@
+,Value
+Records with G3 = 0,38.0
+Share of all students (%),9.620253164556962
+...of which absences == 0,38.0
+Records with G2 = 0,13.0
+...of which also G3 = 0,13.0
+Minimum G1 among G3 = 0 records,4.0
+Median G2 among G3 = 0 records,5.0
+"Pass rate overall (%), Track A",67.08860759493672
+"Pass rate among G3 > 0 (%), Track B",74.2296918767507
+"Spearman(absences, G3), Track A",0.017730669122425113
+"Spearman(absences, G3), Track B",-0.244196948637836
+"Pearson(absences, G3), Track A",0.034247316150069325
+"Pearson(absences, G3), Track B",-0.2131285321438089

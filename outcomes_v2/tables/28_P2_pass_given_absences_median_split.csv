@@ -1,0 +1,5 @@
+Track,abs_median,Total students,Passing,Failing,P(Pass | group) %,95% CI low %,95% CI high %,Small group (n<10)
+"Track A (primary, as recorded)",> median (4),151,97,54,64.23841059602648,56.32754823580859,71.44279203836426,False
+"Track A (primary, as recorded)",≤ median (4),244,168,76,68.85245901639344,62.787408611983764,74.33309593869323,False
+"Track B (sensitivity, G3 > 0)",> median (4),151,97,54,64.23841059602648,56.32754823580859,71.44279203836426,False
+"Track B (sensitivity, G3 > 0)",≤ median (4),206,168,38,81.55339805825243,75.69621907252798,86.25531363726066,False

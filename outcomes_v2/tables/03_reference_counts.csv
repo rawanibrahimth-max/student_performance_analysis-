@@ -1,0 +1,11 @@
+,Recomputed,Reference,Match
+G3 = 0 records,38,38,True
+G2 = 0 records,13,13,True
+Pass (G3 >= 10),265,265,True
+Fail (G3 < 10),130,130,True
+studytime = 1,105,105,True
+studytime = 2,198,198,True
+studytime = 3,65,65,True
+studytime = 4,27,27,True
+failures = 0,312,312,True
+max absences,75,75,True

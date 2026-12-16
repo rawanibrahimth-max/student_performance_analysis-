@@ -1,0 +1,9 @@
+Track,Stratum,n,Spearman ρ,p
+"Track A (primary, as recorded)",All,395,0.017730669122425113,0.7253626110680619
+"Track A (primary, as recorded)",failures = 0,312,-0.0594815590032212,0.2949315939490056
+"Track A (primary, as recorded)",failures = 1,50,0.43316414378703916,0.0016773241864234199
+"Track A (primary, as recorded)",failures = 2+,33,0.5634243952527345,0.0006399442316210631
+"Track B (sensitivity, G3 > 0)",All,357,-0.244196948637836,3.031825957781474e-06
+"Track B (sensitivity, G3 > 0)",failures = 0,294,-0.21435897941495702,0.00021309211821158317
+"Track B (sensitivity, G3 > 0)",failures = 1,40,-0.009620108114452342,0.9530199111378134
+"Track B (sensitivity, G3 > 0)",failures = 2+,23,-0.11937306420351801,0.5874648327496511

@@ -1,0 +1,17 @@
+Feature,Calculation,Purpose,Leakage status
+g3_zero_flag,1 if G3 = 0 (created in Section 3.1),Defines Track B; diagnostics,Outcome-derived: diagnostic only
+absences_iqr_flag,1 if absences > IQR upper fence (created in Section 3),Marks extreme absence counts,None
+pass_fail,1 if G3 ≥ 10 else 0,Outcome of the probability analysis,Outcome-derived: never an explanatory variable
+study_category,"studytime 1–4 → '<2 h', '2–5 h', '5–10 h', '>10 h'",Readable labels for the documented bins,None
+absence_category,absences: 0 → None; 1–5 → Low; ≥6 → High,Zero-inflation is its own group; the rest is split near its middle (chosen from the distribution),None
+high_absence_median,1 if absences > median,Sensitivity check on the absence cut-points,None
+failure_group,failures: 0 / 1 / 2+,"Categories 2 and 3 are too small (n = 17, 16) to analyse separately",None
+parent_edu_mean,(Medu + Fedu) / 2,One family-background indicator for RQ5,None
+parent_edu_max,"max(Medu, Fedu)",Highest parental education (alternative indicator),None
+delta_G2_G1,G2 − G1,Progression between periods 1 and 2,"None (G1, G2 only)"
+delta_G3_G2,G3 − G2,Progression between periods 2 and 3,Contains G3: descriptive only
+delta_G3_G1,G3 − G1,Overall progression,Contains G3: descriptive only
+trend_group,sign of G3 − G1: declined / unchanged / improved,Summarise progression,Contains G3: descriptive only
+grade_mean_all,"mean(G1, G2, G3)",Descriptive summary of overall level,Contains G3: descriptive only
+absences_log1p,log(1 + absences),Reduces right skew; used only where a method needs it (PCA),None
+*_bin (8 columns),"yes → 1, no → 0 for schoolsup, famsup, paid, activities, nursery, higher, internet, romantic",Numeric coding of binaries for PCA,None

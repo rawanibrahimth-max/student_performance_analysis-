@@ -1,0 +1,31 @@
+Variable,Rank: rank R²,Rank: linear R² (F),Rank: MI excess,Votes (top 10),Selected,Selected in Track B (sensitivity),Within-type effect (screening),Screening measure,"p (screening, BH)"
+failures,1.0,1.0,2.0,3,True,True,-0.361223517700282,Spearman ρ,3.8456399347041745e-12
+Mjob,3.0,4.0,3.0,3,True,True,0.04093236927168729,Kruskal ε²,0.010698560846400454
+age,4.0,5.0,9.0,3,True,True,-0.17343754686136573,Spearman ρ,0.004137381619568617
+higher,5.0,3.0,5.0,3,True,False,0.4521333333333333,rank-biserial (yes vs other),0.004137381619568617
+Medu,2.0,2.0,11.0,2,True,True,0.2250358528745645,Spearman ρ,9.435672015914157e-05
+Fedu,6.0,6.0,25.0,2,True,True,0.17004900082627797,Spearman ρ,0.004137381619568617
+goout,7.0,7.0,22.0,2,True,True,-0.1661187496045088,Spearman ρ,0.004596320702335571
+schoolsup,8.0,16.0,4.0,2,True,True,-0.25820793433652534,rank-biserial (yes vs other),0.010698560846400454
+Dalc,9.0,22.0,6.0,2,True,True,-0.12094448004589974,Spearman ρ,0.048431042315171584
+traveltime,10.0,9.0,19.0,2,True,False,-0.12053038660352437,Spearman ρ,0.048431042315171584
+romantic,16.0,8.0,7.0,2,True,False,-0.11147597649498786,rank-biserial (yes vs other),0.1303687235280153
+address,11.0,10.0,12.0,1,False,False,0.16505034053893985,rank-biserial (U vs other),0.048431042315171584
+studytime,13.0,15.0,10.0,1,False,False,0.10516968678133246,Spearman ρ,0.08130605538510985
+Walc,14.0,23.0,8.0,1,False,True,-0.10445859969861528,Spearman ρ,0.08130605538510985
+absences,29.0,28.0,1.0,1,False,True,0.017730669122425113,Spearman ρ,0.750375114897995
+internet,12.0,14.0,17.0,0,False,False,0.16616008105369806,rank-biserial (yes vs other),0.08099076644782767
+sex,15.0,11.0,16.0,0,False,False,0.11877828054298645,rank-biserial (M vs other),0.08130605538510985
+Fjob,17.0,18.0,28.0,0,False,False,0.015930033863222216,Kruskal ε²,0.28270640329913377
+reason,18.0,12.0,24.0,0,False,False,0.012351229959436952,Kruskal ε²,0.28270640329913377
+guardian,19.0,19.0,13.0,0,False,False,0.009677841391466555,Kruskal ε²,0.26222543231012846
+famsize,20.0,17.0,15.0,0,False,False,0.08409814572017238,rank-biserial (LE3 vs other),0.28270640329913377
+school,21.0,26.0,20.0,0,False,False,-0.11573439641210914,rank-biserial (MS vs other),0.28598440498716454
+paid,22.0,13.0,14.0,0,False,False,0.07029999483657767,rank-biserial (yes vs other),0.30916018953066055
+famrel,23.0,25.0,29.0,0,False,False,0.05497687081409259,Spearman ρ,0.3596227129009154
+famsup,24.0,27.0,21.0,0,False,False,-0.05957975476692057,rank-biserial (yes vs other),0.3956791633869501
+health,25.0,20.0,27.0,0,False,False,-0.047789506549450154,Spearman ρ,0.4121654239218861
+Pstatus,26.0,21.0,23.0,0,False,False,-0.08343668182444541,rank-biserial (T vs other),0.4384844845014562
+nursery,27.0,24.0,18.0,0,False,False,0.04521506644648898,rank-biserial (yes vs other),0.587643589406555
+activities,28.0,29.0,26.0,0,False,False,0.030004616094783776,rank-biserial (yes vs other),0.6480624370994825
+freetime,30.0,30.0,30.0,0,False,False,-0.004993740953811285,Spearman ρ,0.921190102309402

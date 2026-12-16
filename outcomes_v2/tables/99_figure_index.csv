@@ -1,0 +1,29 @@
+Figure,Title,Analysis,File
+1,G3=0 records versus others: effect sizes,Wrangling: G3 = 0 investigation,outcomes_v2/figures/fig_01_g3_0_records_versus_others__effect_sizes.png
+2,Grade distributions G1 G2 G3,EDA: univariate,outcomes_v2/figures/fig_02_grade_distributions_g1_g2_g3.png
+3,Absences distribution raw and log scale,EDA: univariate,outcomes_v2/figures/fig_03_absences_distribution_raw_and_log_scale.png
+4,Frequencies of ordinal variables,EDA: univariate,outcomes_v2/figures/fig_04_frequencies_of_ordinal_variables.png
+5,Frequencies of binary and nominal variables,EDA: univariate,outcomes_v2/figures/fig_05_frequencies_of_binary_and_nominal_variables.png
+6,Final grade by weekly study time,EDA: bivariate (RQ1),outcomes_v2/figures/fig_06_final_grade_by_weekly_study_time.png
+7,Final grade versus absences both tracks,EDA: bivariate (RQ2),outcomes_v2/figures/fig_07_final_grade_versus_absences_both_tracks.png
+8,Final grade by failures and parental education,"EDA: bivariate (RQ4, RQ5)",outcomes_v2/figures/fig_08_final_grade_by_failures_and_parental_education.png
+9,Final grade by support variables,EDA: bivariate (RQ6),outcomes_v2/figures/fig_09_final_grade_by_support_variables.png
+10,Spearman correlation matrix,EDA: bivariate / correlation,outcomes_v2/figures/fig_10_spearman_correlation_matrix.png
+11,Study time by absence category heatmaps,"EDA: multivariate (RQ1, RQ2)",outcomes_v2/figures/fig_11_study_time_by_absence_category_heatmaps.png
+12,Failures by study time heatmaps,"EDA: multivariate (RQ1, RQ4)",outcomes_v2/figures/fig_12_failures_by_study_time_heatmaps.png
+13,Mean and distribution of grades by period,EDA: grade trend (RQ3),outcomes_v2/figures/fig_13_mean_and_distribution_of_grades_by_period.png
+14,Individual grade trajectories,EDA: grade trend (RQ3),outcomes_v2/figures/fig_14_individual_grade_trajectories.png
+15,Distribution of grade changes between periods,EDA: grade trend (RQ3),outcomes_v2/figures/fig_15_distribution_of_grade_changes_between_periods.png
+16,Variable-level selection criteria versus G3,Feature selection: consensus,outcomes_v2/figures/fig_16_variable_level_selection_criteria_versus_g3.png
+17,P(Pass given study time),Probability: P1,outcomes_v2/figures/fig_17_p_pass_given_study_time.png
+18,P(Pass) by absences failures and support,Probability: P2-P4,outcomes_v2/figures/fig_18_p_pass__by_absences_failures_and_support.png
+19,Assumption checks Q-Q plots and spread,Hypothesis testing: assumptions,outcomes_v2/figures/fig_19_assumption_checks_q_q_plots_and_spread.png
+20,Primary family adjusted p-values,Hypothesis testing: summary,outcomes_v2/figures/fig_20_primary_family_adjusted_p_values.png
+21,Effect sizes primary versus sensitivity,Hypothesis testing: sensitivity (Track B),outcomes_v2/figures/fig_21_effect_sizes_primary_versus_sensitivity.png
+22,Correlation matrix of PCA V1 variables,PCA: input correlation structure,outcomes_v2/figures/fig_22_correlation_matrix_of_pca_v1_variables.png
+23,PCA scree and cumulative variance,PCA: component selection,outcomes_v2/figures/fig_23_pca_scree_and_cumulative_variance.png
+24,PC1 vs PC2 scatter plots,PCA: score plot,outcomes_v2/figures/fig_24_pc1_vs_pc2_scatter_plots.png
+25,PCA loadings heatmap and bar charts,PCA: loadings,outcomes_v2/figures/fig_25_pca_loadings_heatmap_and_bar_charts.png
+26,PCA biplot,PCA: biplot,outcomes_v2/figures/fig_26_pca_biplot.png
+27,PCA bootstrap stability of loadings,PCA: robustness,outcomes_v2/figures/fig_27_pca_bootstrap_stability_of_loadings.png
+28,Explained variance across PCA variants,PCA: sensitivity,outcomes_v2/figures/fig_28_explained_variance_across_pca_variants.png
