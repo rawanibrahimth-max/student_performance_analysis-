@@ -1,0 +1,4 @@
+# requirements_app.txt - Streamlit dashboard packages (versions installed in the project .venv)
+
+altair==6.4.0
+streamlit==1.68.0

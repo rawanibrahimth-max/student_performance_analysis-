@@ -1,0 +1,14 @@
+# Local virtual environment (recreate with scripts\setup_env.bat)
+.venv/
+
+# Python / Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Portable packages built by scripts\make_portable_package.ps1
+dist/
+*.zip
+
+# Outputs written when a part notebook (01_ ... 07_) is run
+outcomes_parts/
