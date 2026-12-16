@@ -1,0 +1,42 @@
+[theme]
+base = "dark"
+primaryColor = "#3B82F6"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#1B2940"
+textColor = "#F1F5F9"
+linkColor = "#60A5FA"
+borderColor = "#22314B"
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "10px"
+font = "Inter, 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, sans-serif"
+headingFont = "Inter, 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, sans-serif"
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+headingFontSizes = ["2.1rem", "1.45rem", "1.15rem", "1rem", "0.95rem", "0.9rem"]
+baseFontSize = 15
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 700
+codeBackgroundColor = "#1B2940"
+codeTextColor = "#93C5FD"
+dataframeBorderColor = "#22314B"
+dataframeHeaderBackgroundColor = "#1B2940"
+dataframeHeaderTextColor = "#CBD5E1"
+chartCategoricalColors = ["#3B82F6", "#F59E0B", "#14B8A6", "#A78BFA", "#F472B6", "#94A3B8"]
+chartSequentialColors = ["#16243C", "#1C3560", "#1F4A86", "#2563EB", "#3B82F6", "#60A5FA", "#93C5FD", "#BFDBFE", "#DBEAFE", "#EFF6FF"]
+blueColor = "#3B82F6"
+orangeColor = "#F59E0B"
+greenColor = "#14B8A6"
+
+[theme.sidebar]
+backgroundColor = "#080D19"
+secondaryBackgroundColor = "#111A2B"
+borderColor = "#1A2539"
+
+[server]
+headless = true
+address = "localhost"   # serve only on this machine
+runOnSave = true            # re-run the app automatically when a source file is saved
+fileWatcherType = "auto"    # uses watchdog (installed) for fast change detection
+
+[browser]
+gatherUsageStats = false
