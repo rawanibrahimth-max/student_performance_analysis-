@@ -27,7 +27,7 @@ Write-Host "Project : $project"
 Write-Host "Zip     : $zip"
 
 # Excluded: the virtual environment (recreate with scripts\setup_env.bat), caches, local tool settings.
-$excludeDirs = @(".venv", "__pycache__", ".ipynb_checkpoints", ".claude", "dist")
+$excludeDirs = @(".venv", "__pycache__", ".ipynb_checkpoints", "dist")
 if (Test-Path $staging) { Remove-Item $staging -Recurse -Force }
 $rc = robocopy $project (Join-Path $staging "Student Performance") /E /XD $excludeDirs /XF *.pyc /NFL /NDL /NJH /NJS /NP
 if ($LASTEXITCODE -ge 8) { throw "Copy to the staging folder failed (robocopy exit code $LASTEXITCODE)." }
