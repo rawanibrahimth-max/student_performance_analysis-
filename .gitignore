@@ -9,6 +9,7 @@ __pycache__/
 # Portable packages built by scripts\make_portable_package.ps1
 dist/
 *.zip
+!colab_files.zip
 
 # Outputs written when a part notebook (01_ ... 07_) is run
 outcomes_parts/
